@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+client/node_modules/
+server/node_modules/
+client/dist/
+server/dist/
+.env
+# ignore .pt files
+*.pt
+/server/*.pt
+*__pycache__

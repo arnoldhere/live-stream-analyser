@@ -1,0 +1,6 @@
+ultralytics==8.1.0
+opencv-python==4.9.0.80
+celery==5.3.6
+redis==5.0.1
+sqlalchemy==2.0.25
+dotenv
